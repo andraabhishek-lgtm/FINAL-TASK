@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRODUCT DASHBORD</title>
+    <link rel="stylesheet" href="./task8.css">
+</head>
+<body>
+    <div class="main">
+        <header class="head">
+            <div class="head content">
+                <!-- <p class="eye">Mini Project</p> -->
+                <h1>
+                    E-commerce Product Dashbord
+                </h1>
+                <!-- <br>
+                <br> -->
+                <p class="headtext">
+                    Explore product,refie the list instantly,and manage card in one clean dashbord
+                </p>
+            </div>
+            <div class="card">
+                <span>
+                    Cart Items
+                </span>
+                <strong class="cart-count">0</strong>
+            </div>
+        </header>
+        <main class="dashbord">
+            <section class="items">
+                <div class="tool">
+                    <label for="search-input" class="search">
+                        <span>Search</span>
+                        <input type="search"
+                        id="search-input"
+                        placeholder="search by title or category"
+                        >
+                    </label>
+                    <label for="category-filter" class="filter-box">
+                        <span>Category</span>
+                        <select name="" id="category-filter">
+                            <option value="all">All Categories</option>
+                        </select>
+                    </label>
+                    <div class="sort-box">
+                        <span>sort by price</span>
+                        <div class="sort-action">
+                            <button id="sort-low" type="button">Low to High</button>
+                            <button id="sort-High" type="button">High to Low</button>
+                        </div>
+                    </div>
+                </div>
+
+        <div id="status-message" class="status-message">Loading</div>
+        <section
+        id="product-grid"
+        class="product-grid"
+        aria-live="polite">
+        </section>
+
+
+            </section>
+            <aside class="cart-panel">
+                <div class="cart-panel_header">
+                    <h2>
+                        Your Cart
+                    </h2>
+                    <p>
+                        Track Quantity and total price instantly.
+                    </p>
+                </div>
+                <div id="cart-items" class="cart-items"></div>
+                <div class="cart-total">
+                 <span>Total</span>
+                 <strong id="cart-total-price">$0.00</strong>
+                </div>
+            </aside>
+        </main>
+    </div>
+    <script src="./task8.js"></script>
+    
+</body>
+</html>
